@@ -16,17 +16,24 @@ public class Ejemplo001 {
      */
     public static void main(String[] args) {
         String cadenaFinal = "";
-        for (int i = 1; i <= 10; i++) {
-            
-            cadenaFinal = String.format("%s%d", 
-                    cadenaFinal,i);
+        for (int i = 11; i <= 10; i++) {
+
+            cadenaFinal = String.format("%s%d\n",
+                    cadenaFinal, i);
         }
+        
+        /*
+        No se ingresa al primer for debido a que la variable de contador esta 
+        inicializada con el valor 11, y la condicion dice que para entrar al 
+        ciclo el contador debe ser menor o igual al 10, y como once es mayor no 
+        se cumple esa condición y por ende no entra.
+         */
         
         for (int i = 1; i < 11; i++) {
-            cadenaFinal = String.format("%s%d", 
-                    cadenaFinal,i);
+            cadenaFinal = String.format("%s%d\n",
+                    cadenaFinal, i);
         }
-        
+
         System.out.printf("%s", cadenaFinal);
 
     }
