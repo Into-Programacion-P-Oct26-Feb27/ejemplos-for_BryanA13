@@ -15,20 +15,32 @@ public class Ejemplo012 {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        
-        System.out.println("Ciclo con incremente de contador de 5 en 5");            
-      
+        String cadena = "";
+        int suma = 0;
+
+        cadena = String.format("%sCiclo con incremente de contador de 5 en 5:\n",
+                cadena);
+
         for (int i = 0; i < 10; i += 5) {
-            System.out.printf("%d\n", i);
+            cadena = String.format("%s%d\n", cadena, i);
+            suma = suma + i;
         }
-        
-        System.out.println("Ciclo con incremente de contador de 3 en 3");            
-        
+
+        cadena = String.format("%sLa suma de los valores es:%d\n",
+                cadena, suma);
+
+        cadena = String.format("%sCiclo con incremente de contador de 3 en 3:\n",
+                cadena);
+
         for (int i = 0; i < 10; i += 3) {
-            System.out.printf("%d\n", i);
+            cadena = String.format("%s%d\n",cadena, i);
+            suma = suma + i;
         }
-        
-        
+
+        cadena = String.format("%sLa suma de los valores es:%d\n",
+                cadena, suma);
+
+        System.out.printf("%s", cadena);
     }
-    
+
 }
